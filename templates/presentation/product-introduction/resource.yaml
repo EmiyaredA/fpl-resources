@@ -1,0 +1,44 @@
+{
+  "id": "product-introduction",
+  "name": "产品介绍 · Studio",
+  "type": "template",
+  "version": "0.1.0",
+  "description": "三页可编辑产品介绍模板，用清晰的叙事开启下一次展示。",
+  "license": "MIT",
+  "status": "draft",
+  "format": "pptx",
+  "entry": "README.md",
+  "files": [
+    "README.md",
+    "source/deck.json",
+    "source/product-introduction.pptx"
+  ],
+  "tags": [
+    "演示设计",
+    "产品介绍"
+  ],
+  "targets": [
+    "演示工坊",
+    "PowerPoint"
+  ],
+  "origin": "FPL Resources 原创示例",
+  "dependencies": [],
+  "previews": [
+    {
+      "path": "previews/slide-1.png",
+      "kind": "image",
+      "label": "封面"
+    },
+    {
+      "path": "previews/slide-2.png",
+      "kind": "image",
+      "label": "价值说明"
+    },
+    {
+      "path": "previews/slide-3.png",
+      "kind": "image",
+      "label": "结尾"
+    }
+  ],
+  "preview_content_sha256": "24bca51c769ba7eaf92076303c5e9eab3b94bbf6de7cf014c50973af764569c8"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "research-to-document",
+  "name": "调研到文档",
+  "type": "skill",
+  "version": "0.1.0",
+  "description": "用于产品使用、技术方案和论文调研，追踪问题与证据并生成可复核文档；通过 FPL CLI/SDK 将阶段成果保存到思绪工坊。",
+  "license": "LicenseRef-Unknown",
+  "status": "draft",
+  "format": "agent-skill",
+  "entry": "SKILL.md",
+  "files": [
+    "assets/ledger-tables.json",
+    "assets/product-report.md",
+    "assets/project-home.md",
+    "assets/project.json",
+    "assets/technical-report.md",
+    "references/methods.md",
+    "references/multitable.md",
+    "references/records.md",
+    "references/storage.md",
+    "scripts/check_project.py",
+    "SKILL.md"
+  ],
+  "tags": [
+    "FPL 自动化"
+  ],
+  "targets": [
+    "FPL 工坊"
+  ],
+  "origin": "codex/research-to-document、fpl-automation/skills/thought-workshop/research-to-document",
+  "previews": [],
+  "dependencies": [],
+  "license_evidence": [],
+  "license_notes": "未发现适用于完整 Skill 的明确许可；附件中的第三方许可不代表整个 Skill。"
+}

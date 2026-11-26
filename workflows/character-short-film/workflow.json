@@ -1,0 +1,23 @@
+{
+  "format": "fpl-workflow-description",
+  "version": 1,
+  "executable": false,
+  "steps": [
+    {
+      "id": "character",
+      "title": "角色设定"
+    },
+    {
+      "id": "shots",
+      "title": "镜头提示词"
+    },
+    {
+      "id": "generation",
+      "title": "生成镜头"
+    },
+    {
+      "id": "edit",
+      "title": "剪辑与导出"
+    }
+  ]
+}

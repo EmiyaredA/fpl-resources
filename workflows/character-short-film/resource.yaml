@@ -1,0 +1,35 @@
+{
+  "id": "character-short-film",
+  "name": "从角色到短片",
+  "type": "workflow",
+  "version": "0.1.0",
+  "description": "连接角色设定、分镜、镜头生成与剪辑的流程说明示例。",
+  "license": "MIT",
+  "status": "draft",
+  "format": "fpl-workflow-description-v1",
+  "entry": "README.md",
+  "files": [
+    "README.md",
+    "workflow.json"
+  ],
+  "tags": [
+    "视频生成",
+    "流程说明"
+  ],
+  "targets": [
+    "视觉工坊",
+    "视频剪辑工坊"
+  ],
+  "origin": "FPL Resources 原创示例",
+  "previews": [],
+  "dependencies": [
+    {
+      "id": "h3-prompt-writing",
+      "version": "0.1.0"
+    },
+    {
+      "id": "character-three-view-sheet",
+      "version": "0.1.0"
+    }
+  ]
+}
