@@ -1,0 +1,71 @@
+{
+  "id": "visual-creation-foundations",
+  "name": "视觉创作官方基础套装",
+  "type": "bundle",
+  "version": "0.1.2",
+  "description": "角色、场景、道具、故事分镜、模型提示词及长视频替换制作的 10 个独立 Skill，提供明确作用位置与组合说明。",
+  "license": "MIT",
+  "status": "draft",
+  "format": "fpl-bundle-description-v1",
+  "entry": "OVERVIEW.md",
+  "files": [
+    "OVERVIEW.md",
+    "LICENSE"
+  ],
+  "tags": [
+    "官方基础",
+    "视觉创作",
+    "方案包"
+  ],
+  "targets": [
+    "视觉创作工坊",
+    "视频剪辑工坊"
+  ],
+  "origin": "Future Props Lab 原创官方基础套装",
+  "previews": [],
+  "dependencies": [
+    {
+      "id": "fpl-character-cards",
+      "version": "0.1.1"
+    },
+    {
+      "id": "fpl-scene-cards",
+      "version": "0.1.0"
+    },
+    {
+      "id": "fpl-prop-cards",
+      "version": "0.1.0"
+    },
+    {
+      "id": "fpl-story-to-storyboard",
+      "version": "0.1.0"
+    },
+    {
+      "id": "fpl-image-model-prompts",
+      "version": "0.1.0"
+    },
+    {
+      "id": "fpl-video-model-prompts",
+      "version": "0.1.0"
+    },
+    {
+      "id": "fpl-speech-audio-prompts",
+      "version": "0.1.0"
+    },
+    {
+      "id": "fpl-video-replacement",
+      "version": "0.1.0"
+    },
+    {
+      "id": "fpl-long-video-production",
+      "version": "0.1.0"
+    },
+    {
+      "id": "character-three-view",
+      "version": "0.1.1"
+    }
+  ],
+  "license_evidence": [
+    "LICENSE"
+  ]
+}
