@@ -17,7 +17,11 @@
 
 43 个 Skill 均保持草稿。anatomy 和 whiteboard-teacher-video 有根级 MIT 声明，保留原版权和第三方归属说明；其他 41 项标记 LicenseRef-Unknown。第三方依赖的 LICENSE 不视为整个 Skill 的许可。未自动改写任何原 Skill 的授权文字，也不因导入而公开发布。
 
-完整文件哈希、来源别名、排除项和目标路径见 [机器台账](skills-inventory.json)。运行 `pnpm test` 会复核导入文件内容与权限；发布前仍须逐项确认来源许可和应用兼容性。
+完整文件哈希、来源别名、排除项和目标路径见 [机器台账](skills-inventory.json)。该台账保留初次导入基线，不改写为后续修订内容。修订资源的原版包和当前文件摘要见 [修订台账](skill-revisions.json)；`pnpm test` 分别复核原版包与导入基线，以及当前文件与登记修订，未修订资源继续逐字节核对原件。发布前仍须逐项确认来源许可和应用兼容性。
+
+2026-11-30：`research-to-document` 升至 0.2.1，加入四类研究来源、影响力快照、原文／PDF 图文证据、逐篇报告和总报告；包含其内容的 `future-props-lab-automation` 同步升至 0.2.1。0.2.1 根据实机入口核对兼容工坊原生工具和外部 CLI，避免旧 CLI 失效阻断可用入口。两者均保留 0.1.0 原版 ZIP 和原始导入摘要，许可与草稿状态不变。下表文件数和验收结果描述初次导入快照，当前版本以修订台账为准。
+
+修订台账也补记本任务之前已提交的 `visual-canvas-editing`、`visual-generation-tasks`、`visual-project-assets` 三项内容变化及其提交来源；本次不改动这些资源及版本。原版快照从初次导入提交恢复并核对原始 SHA-256，避免把既有维护内容误当成初次导入原件。
 
 | Skill | 文件数 | 许可 | 状态 |
 | --- | ---: | --- | --- |
@@ -64,6 +68,8 @@
 | visual-project-assets | 1 | LicenseRef-Unknown | 草稿 |
 | whiteboard-teacher-video | 60 | MIT | 草稿 |
 | workshop-project-library | 1 | LicenseRef-Unknown | 草稿 |
+
+2026-11-30：调研子 Skill 与总包升至 0.2.2，加入 MDX 逐篇／综合报告模板、图／公式／结果表逐项原文截图规范、无相关图表的解释分支和原生标题去重；保留 0.2.1 包及摘要，原始 0.1.0 导入基线不变。预览仅展示模板，不把占位文字当成调研证据。
 
 ## 验收结果
 

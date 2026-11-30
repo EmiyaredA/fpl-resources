@@ -1,0 +1,1043 @@
+{
+  "schema_version": 1,
+  "revisions": [
+    {
+      "id": "future-props-lab-automation",
+      "imported_version": "0.1.0",
+      "original_archive": "docs/imports/originals/future-props-lab-automation-0.1.0.zip",
+      "original_archive_sha256": "7220e8f58be1a773fe73a9fb93a73876daf056ec18bcd5f0cbd7a86414b8df97",
+      "version": "0.2.2",
+      "date": "2026-11-30",
+      "reason": "精读涉及的原图、原文公式和表格逐项截图；无图来源的机制与证据解释；MDX逐篇/综合模板、原生标题去重及可核对预览",
+      "files": [
+        {
+          "path": "README.md",
+          "size": 3601,
+          "sha256": "49a8aeac549e15db4cd8319803c984c36840c6f2638ce3a3ea63d26f9551ff2d",
+          "mode": 420
+        },
+        {
+          "path": "SKILL.md",
+          "size": 4357,
+          "sha256": "7aff8e102bac2009d14153c6d6076fb418754d917c78801cf0267b165a1de54f",
+          "mode": 420
+        },
+        {
+          "path": "scripts/validate_skills.py",
+          "size": 3584,
+          "sha256": "7e2bc7fb31c72533f242074a00266865362a92f2179d5fed55cf4c5882a02f57",
+          "mode": 420
+        },
+        {
+          "path": "skills/audio-annotation/audio-annotation-project-and-document/SKILL.md",
+          "size": 2272,
+          "sha256": "8b108fc05f73ad2ea098d98b12a61b6df1b6b4a65568e79d51ae1e1e055205e2",
+          "mode": 420
+        },
+        {
+          "path": "skills/audio-annotation/audio-annotation-segment-transcription/SKILL.md",
+          "size": 1818,
+          "sha256": "c14c11565409d6e9463729adaab9f835cd709bbeb0222781cd8b320810e8bb56",
+          "mode": 420
+        },
+        {
+          "path": "skills/cross-cutting/call-logs-readonly/SKILL.md",
+          "size": 1429,
+          "sha256": "f26af8e59106ad95f5fc06c5336576a69fda9c011ae74f983cfa969ce726fc2d",
+          "mode": 420
+        },
+        {
+          "path": "skills/cross-cutting/files-library/SKILL.md",
+          "size": 2812,
+          "sha256": "28e5d9337f6750f5fbedc3e11ea6e9415db9830ca61c3f9f8fcc15ed1cfbdf57",
+          "mode": 420
+        },
+        {
+          "path": "skills/cross-cutting/integrations-admin/SKILL.md",
+          "size": 1555,
+          "sha256": "5d2d7f3351f9806191cc12b32c28c768b5773f2b5984e72cdcf8eb1023f31c3f",
+          "mode": 420
+        },
+        {
+          "path": "skills/cross-cutting/model-inference/SKILL.md",
+          "size": 1961,
+          "sha256": "ee1d9287b0abd44623f2b5019daee31da3430080ac7baf19986f0b32eab98757",
+          "mode": 420
+        },
+        {
+          "path": "skills/director-desk/director-project-library/SKILL.md",
+          "size": 2054,
+          "sha256": "25926d1dc8b76d429fadbeba5188712275dea56b4a9a70d3379043917a05f14d",
+          "mode": 420
+        },
+        {
+          "path": "skills/director-desk/director-scene-tools/SKILL.md",
+          "size": 2934,
+          "sha256": "409c273e748d6a04c21e6a3e3e3fe365570f5e814baeca629d99fa1f8cd5fba7",
+          "mode": 420
+        },
+        {
+          "path": "skills/foundation/fpl-connect/SKILL.md",
+          "size": 2220,
+          "sha256": "eda6cb1320d659a55f0dcd16cf5fe2deaf1589c0c1ff5d5a44232afc8cecdb40",
+          "mode": 420
+        },
+        {
+          "path": "skills/foundation/fpl-contracts/SKILL.md",
+          "size": 2960,
+          "sha256": "c9975edc570260f5c56c6c92dc1b5b061040b302667e18f6300f312962aeb9f4",
+          "mode": 420
+        },
+        {
+          "path": "skills/galgame-workshop/galgame-export-handoff/SKILL.md",
+          "size": 1721,
+          "sha256": "7ff42d6cd359363feba9aef88e936aa0c403bc9d2dedc9ec5948676fb8412ba8",
+          "mode": 420
+        },
+        {
+          "path": "skills/galgame-workshop/galgame-project-assets/SKILL.md",
+          "size": 1899,
+          "sha256": "49521da71581d4e691a0e513e79588dfcbfb43be3ebc38f7b188ac3747c1b8f2",
+          "mode": 420
+        },
+        {
+          "path": "skills/galgame-workshop/galgame-story-editing/SKILL.md",
+          "size": 2307,
+          "sha256": "86da7b9d001219f03e658025218af809dd5ce8120d5f82dd1b4aa853ddeaf1a8",
+          "mode": 420
+        },
+        {
+          "path": "skills/galgame-workshop/galgame-transcription-asr/SKILL.md",
+          "size": 1647,
+          "sha256": "33f2601e01fd8afebd9c31e12fd81f8cf9123d5b94b85481ab9d4f34702bf5aa",
+          "mode": 420
+        },
+        {
+          "path": "skills/presentation-workshop/presentation-pptx-export/SKILL.md",
+          "size": 1382,
+          "sha256": "fae221ba4103bc403bcb3f32d6b6c1b3be3ce7d6903f62a3090ddf852752a8cc",
+          "mode": 420
+        },
+        {
+          "path": "skills/presentation-workshop/presentation-slides-editing/SKILL.md",
+          "size": 2378,
+          "sha256": "7f19c926e333b0021b28082719f2b6f80914894b54f7be96283325cf65f949a7",
+          "mode": 420
+        },
+        {
+          "path": "skills/thought-workshop/research-to-document/SKILL.md",
+          "size": 6126,
+          "sha256": "44eaeffae781cc85114906ae096b100f8a1eba5adeb3d1eb1a3b9d8fbee481ca",
+          "mode": 420
+        },
+        {
+          "path": "skills/thought-workshop/research-to-document/agents/openai.yaml",
+          "size": 487,
+          "sha256": "065de053f3c7cc028b9afc16c504ae94656fce783d5700466352eadc2b322f09",
+          "mode": 420
+        },
+        {
+          "path": "skills/thought-workshop/research-to-document/assets/ledger-tables.json",
+          "size": 32907,
+          "sha256": "eff686d2f3b7414608342d3a577cfad34963a84659a67e8ac35d2c625270fbe0",
+          "mode": 420
+        },
+        {
+          "path": "skills/thought-workshop/research-to-document/assets/product-report.md",
+          "size": 1425,
+          "sha256": "49348afaeca249b4a8b9b528ad3ec4651ff18d1488ec3e13eacffc87f00a08d4",
+          "mode": 420
+        },
+        {
+          "path": "skills/thought-workshop/research-to-document/assets/project-home.md",
+          "size": 671,
+          "sha256": "d788cca26566ffeca982553523fb40203616674cf88baf8ac32769757f8c8c4d",
+          "mode": 420
+        },
+        {
+          "path": "skills/thought-workshop/research-to-document/assets/project.json",
+          "size": 548,
+          "sha256": "8df52b9d9d8d6dc8eaa766abc123d0d8537f8ac6bf5872e05d05a0abcd88f8eb",
+          "mode": 420
+        },
+        {
+          "path": "skills/thought-workshop/research-to-document/assets/report-preview.css",
+          "size": 5687,
+          "sha256": "df9d36da2ac7f1f3c07c10cb3b7babad856f810bde15e9c139c5534c17d8108e",
+          "mode": 420
+        },
+        {
+          "path": "skills/thought-workshop/research-to-document/assets/source-report.md",
+          "size": 2801,
+          "sha256": "fad655e65ada8d4e105b05b3e5074091b052a8f99eec07286e69c6a7432dfb7e",
+          "mode": 420
+        },
+        {
+          "path": "skills/thought-workshop/research-to-document/assets/source-report.mdx",
+          "size": 5577,
+          "sha256": "fd37376dd48f88e575b7686c704c2d9c7caf76f2ae68878a4885e50eb822d4be",
+          "mode": 420
+        },
+        {
+          "path": "skills/thought-workshop/research-to-document/assets/technical-report.md",
+          "size": 3199,
+          "sha256": "987e354a3c1067be1308360e4fd25cd5172ddc00f622ce1f1d23dd6d9dcd4f0f",
+          "mode": 420
+        },
+        {
+          "path": "skills/thought-workshop/research-to-document/assets/technical-report.mdx",
+          "size": 4189,
+          "sha256": "383dfdf47be00239d44305eff83c85050d0a21c0b95a790e9b5ae12258a3e61f",
+          "mode": 420
+        },
+        {
+          "path": "skills/thought-workshop/research-to-document/references/impact.md",
+          "size": 2805,
+          "sha256": "a12df7484d6127fa1b8f1ee59564a0a2cfde4bfd0da99c01ae2e80ee6b16016d",
+          "mode": 420
+        },
+        {
+          "path": "skills/thought-workshop/research-to-document/references/methods.md",
+          "size": 2153,
+          "sha256": "5e33cf65f9b8dd4d00938ced7861ea11ac6362f308d50996cf7f979e86c61c3a",
+          "mode": 420
+        },
+        {
+          "path": "skills/thought-workshop/research-to-document/references/multitable.md",
+          "size": 6297,
+          "sha256": "0af3b3476fd92b3d1c95c072a88bdc008d7d37918e5d04fc2393760c99112baa",
+          "mode": 420
+        },
+        {
+          "path": "skills/thought-workshop/research-to-document/references/records.md",
+          "size": 4917,
+          "sha256": "453c7e045e533488088abc29689141a5a402d8fc51c7cc4d9f2c726bcd27056d",
+          "mode": 420
+        },
+        {
+          "path": "skills/thought-workshop/research-to-document/references/reporting.md",
+          "size": 8078,
+          "sha256": "3913c595e8f8e9f598a4610d3815c4e425d4e6b2892a92f76941f448ff076ea1",
+          "mode": 420
+        },
+        {
+          "path": "skills/thought-workshop/research-to-document/references/research.md",
+          "size": 4359,
+          "sha256": "40688e9da4e52759038a9f964bdd9e7dbb7dfcf4c80ef8475beb5517c6fd8d2c",
+          "mode": 420
+        },
+        {
+          "path": "skills/thought-workshop/research-to-document/references/storage.md",
+          "size": 5916,
+          "sha256": "0e9a1ad490e2ee0bbaa8c2543cac6815576b6c5a91adf1c1d8bafec63bef726c",
+          "mode": 420
+        },
+        {
+          "path": "skills/thought-workshop/research-to-document/scripts/check_project.py",
+          "size": 9726,
+          "sha256": "8124a7babdceba75770fc8467d536e23f9a88fe171e2e008b3d347d0f0719d42",
+          "mode": 420
+        },
+        {
+          "path": "skills/thought-workshop/thought-knowledge-library/SKILL.md",
+          "size": 2252,
+          "sha256": "6d94b8737f376b0b254c63220c51041f1491572a82520b03e76d9d75197d5444",
+          "mode": 420
+        },
+        {
+          "path": "skills/thought-workshop/thought-note-editing/SKILL.md",
+          "size": 2023,
+          "sha256": "35382055dfc45e8c4ee889137c9b276093d5b12c1e666491835d9a8a849b383b",
+          "mode": 420
+        },
+        {
+          "path": "skills/thought-workshop/thought-writing-assistant/SKILL.md",
+          "size": 1897,
+          "sha256": "3f86c5d99381b091e3fed68db20a29c512d8df454aeb577827f550248caf7507",
+          "mode": 420
+        },
+        {
+          "path": "skills/video-editor/video-media-assets/SKILL.md",
+          "size": 1492,
+          "sha256": "388a3fe8d22f91164a68d38d26ae1a6321784d9df2b80f649e66f5e6687519fb",
+          "mode": 420
+        },
+        {
+          "path": "skills/video-editor/video-render-export/SKILL.md",
+          "size": 1862,
+          "sha256": "49fc686b8709214e828848df0cea835f722feb64afbd562ec5a27e7f170ddaeb",
+          "mode": 420
+        },
+        {
+          "path": "skills/video-editor/video-timeline-editing/SKILL.md",
+          "size": 1953,
+          "sha256": "41b1e00a7116cef93fb737c7c33e2136aca7c6df42b53847910a590d93ce9f4e",
+          "mode": 420
+        },
+        {
+          "path": "skills/visual-workshop/visual-canvas-editing/SKILL.md",
+          "size": 2532,
+          "sha256": "ac49fe843f68914318dbd2a2bdf02dfdb1dd209b9e1092ab56376f7cf7528d40",
+          "mode": 420
+        },
+        {
+          "path": "skills/visual-workshop/visual-character-replacement/SKILL.md",
+          "size": 6553,
+          "sha256": "c132a09cf9e48cc95a36572e75c72aad9d6453c3a4686ee0030e706ca2d4eb9b",
+          "mode": 420
+        },
+        {
+          "path": "skills/visual-workshop/visual-character-replacement/assets/templates/board.css",
+          "size": 7471,
+          "sha256": "bca80ed168485b263aef93783a9ae2532303323b64993c616e09991135c6c3c6",
+          "mode": 420
+        },
+        {
+          "path": "skills/visual-workshop/visual-character-replacement/assets/templates/board.html",
+          "size": 3574,
+          "sha256": "74e7e4cdd355226b696f8ee12735f479ed8fb98755b9c8d0391075f86eefa52b",
+          "mode": 420
+        },
+        {
+          "path": "skills/visual-workshop/visual-character-replacement/assets/templates/board.js",
+          "size": 18072,
+          "sha256": "b3ebfcc02e5d2b56b2348dcbce1c51ff9b9f4931b3f6f27044a27e27fddd90fa",
+          "mode": 420
+        },
+        {
+          "path": "skills/visual-workshop/visual-character-replacement/assets/templates/candidates.md",
+          "size": 82,
+          "sha256": "cd1ff5a23b9ef74928a7009e3cb23cc359da05c8275f80c5c5ffd8a0986fce14",
+          "mode": 420
+        },
+        {
+          "path": "skills/visual-workshop/visual-character-replacement/assets/templates/demo.json",
+          "size": 13284,
+          "sha256": "1e62ed458edf7350498e8276e059c09776b3a838c53c265eea264c418f3e504a",
+          "mode": 420
+        },
+        {
+          "path": "skills/visual-workshop/visual-character-replacement/assets/templates/final.md",
+          "size": 195,
+          "sha256": "457a33b4440837baddc4a4e5a7f2d3e43e9bc77c6e28cec733d877441bae889a",
+          "mode": 420
+        },
+        {
+          "path": "skills/visual-workshop/visual-character-replacement/assets/templates/overview.md",
+          "size": 194,
+          "sha256": "ddc97137520fa2f649158723e29c3979ce67bc63665e9dd09b5b502c614471aa",
+          "mode": 420
+        },
+        {
+          "path": "skills/visual-workshop/visual-character-replacement/assets/templates/record.json",
+          "size": 1064,
+          "sha256": "d2ec3799682cee458d6374e19d2f0241a79bf03f7c504e24da87513d0a38c8a0",
+          "mode": 420
+        },
+        {
+          "path": "skills/visual-workshop/visual-character-replacement/assets/templates/references.md",
+          "size": 176,
+          "sha256": "6ffe0a80112041645f190e198c4a23106c16f31a5dc68ba00e3f5f425e4d5276",
+          "mode": 420
+        },
+        {
+          "path": "skills/visual-workshop/visual-character-replacement/assets/templates/repairs.md",
+          "size": 79,
+          "sha256": "4a1a3e2d93c68c38df4d634166c878acc18d6c27415cce9c4433bba032412f4f",
+          "mode": 420
+        },
+        {
+          "path": "skills/visual-workshop/visual-character-replacement/assets/templates/shots.md",
+          "size": 80,
+          "sha256": "62fbc4cc345da38efc639d0bff509aa9db96c4eae8915aa0ee6c07cf51e4d201",
+          "mode": 420
+        },
+        {
+          "path": "skills/visual-workshop/visual-character-replacement/references/app-adapter.md",
+          "size": 3591,
+          "sha256": "1df783de91b8bf495c7a3bc7353ec538e16b576d120e798abb6069e622fa5f6e",
+          "mode": 420
+        },
+        {
+          "path": "skills/visual-workshop/visual-character-replacement/references/record-format.md",
+          "size": 5622,
+          "sha256": "ca52322118901a02d0ee987aaeaca576f8416c4b3ac36c6ed2b7d9b28232125c",
+          "mode": 420
+        },
+        {
+          "path": "skills/visual-workshop/visual-character-replacement/references/review-and-refinement.md",
+          "size": 3226,
+          "sha256": "1c46ea30a2e82e54c29445753a48256de4dcf9d0e7f22c0e09eed41b03d591e8",
+          "mode": 420
+        },
+        {
+          "path": "skills/visual-workshop/visual-character-replacement/references/shot-planning.md",
+          "size": 2464,
+          "sha256": "ea691d025afa35c57cd5f94afc46c06206e27c87262407e5129534296a5e8d02",
+          "mode": 420
+        },
+        {
+          "path": "skills/visual-workshop/visual-character-replacement/scripts/board_text.py",
+          "size": 7196,
+          "sha256": "4c94cc9d57ac60af82a27b9bfad675dcf434dc53b3414ec8a09c08a684af8004",
+          "mode": 420
+        },
+        {
+          "path": "skills/visual-workshop/visual-character-replacement/scripts/production_record.py",
+          "size": 20683,
+          "sha256": "1d2046c8f894a785a8c3cd3878f2b8a9c8a229a98c2ddf3ad6154f02cb36d0cf",
+          "mode": 420
+        },
+        {
+          "path": "skills/visual-workshop/visual-character-replacement/scripts/review_board.py",
+          "size": 10139,
+          "sha256": "3c3c00d941e8bef46f6c3b88694a0ab3096dc4996eca1dc2f67435dfbd5724eb",
+          "mode": 420
+        },
+        {
+          "path": "skills/visual-workshop/visual-generation-tasks/SKILL.md",
+          "size": 2592,
+          "sha256": "f628d18ca6f40520a583feb984800d0e8e845032fc9098ef0cafe8f1f4adcd9c",
+          "mode": 420
+        },
+        {
+          "path": "skills/visual-workshop/visual-project-assets/SKILL.md",
+          "size": 2214,
+          "sha256": "5fff889b505b96ea9364ae5c3cc9d628c132a1d13ed0760ae054a0dee364f2c9",
+          "mode": 420
+        },
+        {
+          "path": "skills/workshop-home/workshop-project-library/SKILL.md",
+          "size": 2937,
+          "sha256": "b4b21bd6cf99774d7cfb36ff26ed9e8599d33ec32865f2bfdfb300e200a4ccdd",
+          "mode": 420
+        }
+      ],
+      "previous_versions": [
+        {
+          "id": "future-props-lab-automation",
+          "version": "0.2.1",
+          "archive": "docs/imports/originals/future-props-lab-automation-0.2.1.zip",
+          "sha256": "f648eb2745250ec948ba806aca03306a8518296706095157eedfca72bd149be3",
+          "files": [
+            {
+              "path": "README.md",
+              "size": 3601,
+              "sha256": "49a8aeac549e15db4cd8319803c984c36840c6f2638ce3a3ea63d26f9551ff2d"
+            },
+            {
+              "path": "SKILL.md",
+              "size": 4357,
+              "sha256": "7aff8e102bac2009d14153c6d6076fb418754d917c78801cf0267b165a1de54f"
+            },
+            {
+              "path": "scripts/validate_skills.py",
+              "size": 3584,
+              "sha256": "7e2bc7fb31c72533f242074a00266865362a92f2179d5fed55cf4c5882a02f57"
+            },
+            {
+              "path": "skills/audio-annotation/audio-annotation-project-and-document/SKILL.md",
+              "size": 2272,
+              "sha256": "8b108fc05f73ad2ea098d98b12a61b6df1b6b4a65568e79d51ae1e1e055205e2"
+            },
+            {
+              "path": "skills/audio-annotation/audio-annotation-segment-transcription/SKILL.md",
+              "size": 1818,
+              "sha256": "c14c11565409d6e9463729adaab9f835cd709bbeb0222781cd8b320810e8bb56"
+            },
+            {
+              "path": "skills/cross-cutting/call-logs-readonly/SKILL.md",
+              "size": 1429,
+              "sha256": "f26af8e59106ad95f5fc06c5336576a69fda9c011ae74f983cfa969ce726fc2d"
+            },
+            {
+              "path": "skills/cross-cutting/files-library/SKILL.md",
+              "size": 2812,
+              "sha256": "28e5d9337f6750f5fbedc3e11ea6e9415db9830ca61c3f9f8fcc15ed1cfbdf57"
+            },
+            {
+              "path": "skills/cross-cutting/integrations-admin/SKILL.md",
+              "size": 1555,
+              "sha256": "5d2d7f3351f9806191cc12b32c28c768b5773f2b5984e72cdcf8eb1023f31c3f"
+            },
+            {
+              "path": "skills/cross-cutting/model-inference/SKILL.md",
+              "size": 1961,
+              "sha256": "ee1d9287b0abd44623f2b5019daee31da3430080ac7baf19986f0b32eab98757"
+            },
+            {
+              "path": "skills/director-desk/director-project-library/SKILL.md",
+              "size": 2054,
+              "sha256": "25926d1dc8b76d429fadbeba5188712275dea56b4a9a70d3379043917a05f14d"
+            },
+            {
+              "path": "skills/director-desk/director-scene-tools/SKILL.md",
+              "size": 2934,
+              "sha256": "409c273e748d6a04c21e6a3e3e3fe365570f5e814baeca629d99fa1f8cd5fba7"
+            },
+            {
+              "path": "skills/foundation/fpl-connect/SKILL.md",
+              "size": 2220,
+              "sha256": "eda6cb1320d659a55f0dcd16cf5fe2deaf1589c0c1ff5d5a44232afc8cecdb40"
+            },
+            {
+              "path": "skills/foundation/fpl-contracts/SKILL.md",
+              "size": 2960,
+              "sha256": "c9975edc570260f5c56c6c92dc1b5b061040b302667e18f6300f312962aeb9f4"
+            },
+            {
+              "path": "skills/galgame-workshop/galgame-export-handoff/SKILL.md",
+              "size": 1721,
+              "sha256": "7ff42d6cd359363feba9aef88e936aa0c403bc9d2dedc9ec5948676fb8412ba8"
+            },
+            {
+              "path": "skills/galgame-workshop/galgame-project-assets/SKILL.md",
+              "size": 1899,
+              "sha256": "49521da71581d4e691a0e513e79588dfcbfb43be3ebc38f7b188ac3747c1b8f2"
+            },
+            {
+              "path": "skills/galgame-workshop/galgame-story-editing/SKILL.md",
+              "size": 2307,
+              "sha256": "86da7b9d001219f03e658025218af809dd5ce8120d5f82dd1b4aa853ddeaf1a8"
+            },
+            {
+              "path": "skills/galgame-workshop/galgame-transcription-asr/SKILL.md",
+              "size": 1647,
+              "sha256": "33f2601e01fd8afebd9c31e12fd81f8cf9123d5b94b85481ab9d4f34702bf5aa"
+            },
+            {
+              "path": "skills/presentation-workshop/presentation-pptx-export/SKILL.md",
+              "size": 1382,
+              "sha256": "fae221ba4103bc403bcb3f32d6b6c1b3be3ce7d6903f62a3090ddf852752a8cc"
+            },
+            {
+              "path": "skills/presentation-workshop/presentation-slides-editing/SKILL.md",
+              "size": 2378,
+              "sha256": "7f19c926e333b0021b28082719f2b6f80914894b54f7be96283325cf65f949a7"
+            },
+            {
+              "path": "skills/thought-workshop/research-to-document/SKILL.md",
+              "size": 5842,
+              "sha256": "e493de67fcce74e7c9d274bfaa5461369c800ba42960ee1ce35daedf541e3360"
+            },
+            {
+              "path": "skills/thought-workshop/research-to-document/agents/openai.yaml",
+              "size": 382,
+              "sha256": "00e520ac1f1a213990c4de99d117e174092f988f1311fcfdf83bb2ac7dbadbfd"
+            },
+            {
+              "path": "skills/thought-workshop/research-to-document/assets/ledger-tables.json",
+              "size": 32785,
+              "sha256": "4b2b7f593b04eb29b58a16ce9c54bc57b4806ce8d49970ad902f06ef7d8f1ea2"
+            },
+            {
+              "path": "skills/thought-workshop/research-to-document/assets/product-report.md",
+              "size": 1370,
+              "sha256": "c1fa663d8ebdd11bd58e9ca888b507dd13f2c491a843fe9c6dd72f65c2c5a41f"
+            },
+            {
+              "path": "skills/thought-workshop/research-to-document/assets/project-home.md",
+              "size": 671,
+              "sha256": "d788cca26566ffeca982553523fb40203616674cf88baf8ac32769757f8c8c4d"
+            },
+            {
+              "path": "skills/thought-workshop/research-to-document/assets/project.json",
+              "size": 548,
+              "sha256": "8df52b9d9d8d6dc8eaa766abc123d0d8537f8ac6bf5872e05d05a0abcd88f8eb"
+            },
+            {
+              "path": "skills/thought-workshop/research-to-document/assets/source-report.md",
+              "size": 2325,
+              "sha256": "d407b390c8cb75b4aeee7ecd5fb5cdebef1669e616379b28808f70bf8ca80d2c"
+            },
+            {
+              "path": "skills/thought-workshop/research-to-document/assets/technical-report.md",
+              "size": 2865,
+              "sha256": "f72981367a29ef6d231be1d4993a3acb2ecf509b139a11789604f3cb3e393b1c"
+            },
+            {
+              "path": "skills/thought-workshop/research-to-document/references/impact.md",
+              "size": 2805,
+              "sha256": "a12df7484d6127fa1b8f1ee59564a0a2cfde4bfd0da99c01ae2e80ee6b16016d"
+            },
+            {
+              "path": "skills/thought-workshop/research-to-document/references/methods.md",
+              "size": 2153,
+              "sha256": "5e33cf65f9b8dd4d00938ced7861ea11ac6362f308d50996cf7f979e86c61c3a"
+            },
+            {
+              "path": "skills/thought-workshop/research-to-document/references/multitable.md",
+              "size": 6297,
+              "sha256": "0af3b3476fd92b3d1c95c072a88bdc008d7d37918e5d04fc2393760c99112baa"
+            },
+            {
+              "path": "skills/thought-workshop/research-to-document/references/records.md",
+              "size": 4917,
+              "sha256": "453c7e045e533488088abc29689141a5a402d8fc51c7cc4d9f2c726bcd27056d"
+            },
+            {
+              "path": "skills/thought-workshop/research-to-document/references/reporting.md",
+              "size": 5717,
+              "sha256": "76b96f227e399bf4f797cb9db720f3b38fd351068bbede2efe9ff620e80df4d1"
+            },
+            {
+              "path": "skills/thought-workshop/research-to-document/references/research.md",
+              "size": 4359,
+              "sha256": "40688e9da4e52759038a9f964bdd9e7dbb7dfcf4c80ef8475beb5517c6fd8d2c"
+            },
+            {
+              "path": "skills/thought-workshop/research-to-document/references/storage.md",
+              "size": 5534,
+              "sha256": "a360775674b047b1d29bce1dd3184aa9f93f99efbf16af59a1240db0a3c63a33"
+            },
+            {
+              "path": "skills/thought-workshop/research-to-document/scripts/check_project.py",
+              "size": 9726,
+              "sha256": "8124a7babdceba75770fc8467d536e23f9a88fe171e2e008b3d347d0f0719d42"
+            },
+            {
+              "path": "skills/thought-workshop/thought-knowledge-library/SKILL.md",
+              "size": 2252,
+              "sha256": "6d94b8737f376b0b254c63220c51041f1491572a82520b03e76d9d75197d5444"
+            },
+            {
+              "path": "skills/thought-workshop/thought-note-editing/SKILL.md",
+              "size": 2023,
+              "sha256": "35382055dfc45e8c4ee889137c9b276093d5b12c1e666491835d9a8a849b383b"
+            },
+            {
+              "path": "skills/thought-workshop/thought-writing-assistant/SKILL.md",
+              "size": 1897,
+              "sha256": "3f86c5d99381b091e3fed68db20a29c512d8df454aeb577827f550248caf7507"
+            },
+            {
+              "path": "skills/video-editor/video-media-assets/SKILL.md",
+              "size": 1492,
+              "sha256": "388a3fe8d22f91164a68d38d26ae1a6321784d9df2b80f649e66f5e6687519fb"
+            },
+            {
+              "path": "skills/video-editor/video-render-export/SKILL.md",
+              "size": 1862,
+              "sha256": "49fc686b8709214e828848df0cea835f722feb64afbd562ec5a27e7f170ddaeb"
+            },
+            {
+              "path": "skills/video-editor/video-timeline-editing/SKILL.md",
+              "size": 1953,
+              "sha256": "41b1e00a7116cef93fb737c7c33e2136aca7c6df42b53847910a590d93ce9f4e"
+            },
+            {
+              "path": "skills/visual-workshop/visual-canvas-editing/SKILL.md",
+              "size": 2532,
+              "sha256": "ac49fe843f68914318dbd2a2bdf02dfdb1dd209b9e1092ab56376f7cf7528d40"
+            },
+            {
+              "path": "skills/visual-workshop/visual-character-replacement/SKILL.md",
+              "size": 6553,
+              "sha256": "c132a09cf9e48cc95a36572e75c72aad9d6453c3a4686ee0030e706ca2d4eb9b"
+            },
+            {
+              "path": "skills/visual-workshop/visual-character-replacement/assets/templates/board.css",
+              "size": 7471,
+              "sha256": "bca80ed168485b263aef93783a9ae2532303323b64993c616e09991135c6c3c6"
+            },
+            {
+              "path": "skills/visual-workshop/visual-character-replacement/assets/templates/board.html",
+              "size": 3574,
+              "sha256": "74e7e4cdd355226b696f8ee12735f479ed8fb98755b9c8d0391075f86eefa52b"
+            },
+            {
+              "path": "skills/visual-workshop/visual-character-replacement/assets/templates/board.js",
+              "size": 18072,
+              "sha256": "b3ebfcc02e5d2b56b2348dcbce1c51ff9b9f4931b3f6f27044a27e27fddd90fa"
+            },
+            {
+              "path": "skills/visual-workshop/visual-character-replacement/assets/templates/candidates.md",
+              "size": 82,
+              "sha256": "cd1ff5a23b9ef74928a7009e3cb23cc359da05c8275f80c5c5ffd8a0986fce14"
+            },
+            {
+              "path": "skills/visual-workshop/visual-character-replacement/assets/templates/demo.json",
+              "size": 13284,
+              "sha256": "1e62ed458edf7350498e8276e059c09776b3a838c53c265eea264c418f3e504a"
+            },
+            {
+              "path": "skills/visual-workshop/visual-character-replacement/assets/templates/final.md",
+              "size": 195,
+              "sha256": "457a33b4440837baddc4a4e5a7f2d3e43e9bc77c6e28cec733d877441bae889a"
+            },
+            {
+              "path": "skills/visual-workshop/visual-character-replacement/assets/templates/overview.md",
+              "size": 194,
+              "sha256": "ddc97137520fa2f649158723e29c3979ce67bc63665e9dd09b5b502c614471aa"
+            },
+            {
+              "path": "skills/visual-workshop/visual-character-replacement/assets/templates/record.json",
+              "size": 1064,
+              "sha256": "d2ec3799682cee458d6374e19d2f0241a79bf03f7c504e24da87513d0a38c8a0"
+            },
+            {
+              "path": "skills/visual-workshop/visual-character-replacement/assets/templates/references.md",
+              "size": 176,
+              "sha256": "6ffe0a80112041645f190e198c4a23106c16f31a5dc68ba00e3f5f425e4d5276"
+            },
+            {
+              "path": "skills/visual-workshop/visual-character-replacement/assets/templates/repairs.md",
+              "size": 79,
+              "sha256": "4a1a3e2d93c68c38df4d634166c878acc18d6c27415cce9c4433bba032412f4f"
+            },
+            {
+              "path": "skills/visual-workshop/visual-character-replacement/assets/templates/shots.md",
+              "size": 80,
+              "sha256": "62fbc4cc345da38efc639d0bff509aa9db96c4eae8915aa0ee6c07cf51e4d201"
+            },
+            {
+              "path": "skills/visual-workshop/visual-character-replacement/references/app-adapter.md",
+              "size": 3591,
+              "sha256": "1df783de91b8bf495c7a3bc7353ec538e16b576d120e798abb6069e622fa5f6e"
+            },
+            {
+              "path": "skills/visual-workshop/visual-character-replacement/references/record-format.md",
+              "size": 5622,
+              "sha256": "ca52322118901a02d0ee987aaeaca576f8416c4b3ac36c6ed2b7d9b28232125c"
+            },
+            {
+              "path": "skills/visual-workshop/visual-character-replacement/references/review-and-refinement.md",
+              "size": 3226,
+              "sha256": "1c46ea30a2e82e54c29445753a48256de4dcf9d0e7f22c0e09eed41b03d591e8"
+            },
+            {
+              "path": "skills/visual-workshop/visual-character-replacement/references/shot-planning.md",
+              "size": 2464,
+              "sha256": "ea691d025afa35c57cd5f94afc46c06206e27c87262407e5129534296a5e8d02"
+            },
+            {
+              "path": "skills/visual-workshop/visual-character-replacement/scripts/board_text.py",
+              "size": 7196,
+              "sha256": "4c94cc9d57ac60af82a27b9bfad675dcf434dc53b3414ec8a09c08a684af8004"
+            },
+            {
+              "path": "skills/visual-workshop/visual-character-replacement/scripts/production_record.py",
+              "size": 20683,
+              "sha256": "1d2046c8f894a785a8c3cd3878f2b8a9c8a229a98c2ddf3ad6154f02cb36d0cf"
+            },
+            {
+              "path": "skills/visual-workshop/visual-character-replacement/scripts/review_board.py",
+              "size": 10139,
+              "sha256": "3c3c00d941e8bef46f6c3b88694a0ab3096dc4996eca1dc2f67435dfbd5724eb"
+            },
+            {
+              "path": "skills/visual-workshop/visual-generation-tasks/SKILL.md",
+              "size": 2592,
+              "sha256": "f628d18ca6f40520a583feb984800d0e8e845032fc9098ef0cafe8f1f4adcd9c"
+            },
+            {
+              "path": "skills/visual-workshop/visual-project-assets/SKILL.md",
+              "size": 2214,
+              "sha256": "5fff889b505b96ea9364ae5c3cc9d628c132a1d13ed0760ae054a0dee364f2c9"
+            },
+            {
+              "path": "skills/workshop-home/workshop-project-library/SKILL.md",
+              "size": 2937,
+              "sha256": "b4b21bd6cf99774d7cfb36ff26ed9e8599d33ec32865f2bfdfb300e200a4ccdd"
+            }
+          ],
+          "reason": "研究成果综合调研、逐篇报告与证据图文分析、影响力快照；父包同步嵌套内容；入口核对后兼容工坊原生工具与外部 CLI，不强制旧客户端连接"
+        }
+      ],
+      "previews": [
+        {
+          "path": "skills/thought-workshop/research-to-document/previews/reading-template.png",
+          "size": 172375,
+          "sha256": "15c255326a18bbedf114d4e42c62d2f2cd1cc947fddcc0ab86d2203fdf166dbd"
+        },
+        {
+          "path": "skills/thought-workshop/research-to-document/previews/synthesis-template.png",
+          "size": 152286,
+          "sha256": "efa03d766afa19ba01d3218c50e7b4b560ad9e09d66f92ed9b5de21067bc0853"
+        }
+      ]
+    },
+    {
+      "id": "research-to-document",
+      "imported_version": "0.1.0",
+      "original_archive": "docs/imports/originals/research-to-document-0.1.0.zip",
+      "original_archive_sha256": "ed1a640cfb4ab85f15247f6119eb3b327f2624c4b11037e9f53bb32bd5c2a754",
+      "version": "0.2.2",
+      "date": "2026-11-30",
+      "reason": "精读涉及的原图、原文公式和表格逐项截图；无图来源的机制与证据解释；MDX逐篇/综合模板、原生标题去重及可核对预览",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "size": 6126,
+          "sha256": "44eaeffae781cc85114906ae096b100f8a1eba5adeb3d1eb1a3b9d8fbee481ca",
+          "mode": 420
+        },
+        {
+          "path": "agents/openai.yaml",
+          "size": 487,
+          "sha256": "065de053f3c7cc028b9afc16c504ae94656fce783d5700466352eadc2b322f09",
+          "mode": 420
+        },
+        {
+          "path": "assets/ledger-tables.json",
+          "size": 32907,
+          "sha256": "eff686d2f3b7414608342d3a577cfad34963a84659a67e8ac35d2c625270fbe0",
+          "mode": 420
+        },
+        {
+          "path": "assets/product-report.md",
+          "size": 1425,
+          "sha256": "49348afaeca249b4a8b9b528ad3ec4651ff18d1488ec3e13eacffc87f00a08d4",
+          "mode": 420
+        },
+        {
+          "path": "assets/project-home.md",
+          "size": 671,
+          "sha256": "d788cca26566ffeca982553523fb40203616674cf88baf8ac32769757f8c8c4d",
+          "mode": 420
+        },
+        {
+          "path": "assets/project.json",
+          "size": 548,
+          "sha256": "8df52b9d9d8d6dc8eaa766abc123d0d8537f8ac6bf5872e05d05a0abcd88f8eb",
+          "mode": 420
+        },
+        {
+          "path": "assets/report-preview.css",
+          "size": 5687,
+          "sha256": "df9d36da2ac7f1f3c07c10cb3b7babad856f810bde15e9c139c5534c17d8108e",
+          "mode": 420
+        },
+        {
+          "path": "assets/source-report.md",
+          "size": 2801,
+          "sha256": "fad655e65ada8d4e105b05b3e5074091b052a8f99eec07286e69c6a7432dfb7e",
+          "mode": 420
+        },
+        {
+          "path": "assets/source-report.mdx",
+          "size": 5577,
+          "sha256": "fd37376dd48f88e575b7686c704c2d9c7caf76f2ae68878a4885e50eb822d4be",
+          "mode": 420
+        },
+        {
+          "path": "assets/technical-report.md",
+          "size": 3199,
+          "sha256": "987e354a3c1067be1308360e4fd25cd5172ddc00f622ce1f1d23dd6d9dcd4f0f",
+          "mode": 420
+        },
+        {
+          "path": "assets/technical-report.mdx",
+          "size": 4189,
+          "sha256": "383dfdf47be00239d44305eff83c85050d0a21c0b95a790e9b5ae12258a3e61f",
+          "mode": 420
+        },
+        {
+          "path": "references/impact.md",
+          "size": 2805,
+          "sha256": "a12df7484d6127fa1b8f1ee59564a0a2cfde4bfd0da99c01ae2e80ee6b16016d",
+          "mode": 420
+        },
+        {
+          "path": "references/methods.md",
+          "size": 2153,
+          "sha256": "5e33cf65f9b8dd4d00938ced7861ea11ac6362f308d50996cf7f979e86c61c3a",
+          "mode": 420
+        },
+        {
+          "path": "references/multitable.md",
+          "size": 6297,
+          "sha256": "0af3b3476fd92b3d1c95c072a88bdc008d7d37918e5d04fc2393760c99112baa",
+          "mode": 420
+        },
+        {
+          "path": "references/records.md",
+          "size": 4917,
+          "sha256": "453c7e045e533488088abc29689141a5a402d8fc51c7cc4d9f2c726bcd27056d",
+          "mode": 420
+        },
+        {
+          "path": "references/reporting.md",
+          "size": 8078,
+          "sha256": "3913c595e8f8e9f598a4610d3815c4e425d4e6b2892a92f76941f448ff076ea1",
+          "mode": 420
+        },
+        {
+          "path": "references/research.md",
+          "size": 4359,
+          "sha256": "40688e9da4e52759038a9f964bdd9e7dbb7dfcf4c80ef8475beb5517c6fd8d2c",
+          "mode": 420
+        },
+        {
+          "path": "references/storage.md",
+          "size": 5916,
+          "sha256": "0e9a1ad490e2ee0bbaa8c2543cac6815576b6c5a91adf1c1d8bafec63bef726c",
+          "mode": 420
+        },
+        {
+          "path": "scripts/check_project.py",
+          "size": 9726,
+          "sha256": "8124a7babdceba75770fc8467d536e23f9a88fe171e2e008b3d347d0f0719d42",
+          "mode": 420
+        }
+      ],
+      "previous_versions": [
+        {
+          "id": "research-to-document",
+          "version": "0.2.1",
+          "archive": "docs/imports/originals/research-to-document-0.2.1.zip",
+          "sha256": "9f7d78bcf383db2dfa14b7f3875ddb6be48622a3802fa1a0340b971ec8814c8c",
+          "files": [
+            {
+              "path": "SKILL.md",
+              "size": 5842,
+              "sha256": "e493de67fcce74e7c9d274bfaa5461369c800ba42960ee1ce35daedf541e3360"
+            },
+            {
+              "path": "agents/openai.yaml",
+              "size": 382,
+              "sha256": "00e520ac1f1a213990c4de99d117e174092f988f1311fcfdf83bb2ac7dbadbfd"
+            },
+            {
+              "path": "assets/ledger-tables.json",
+              "size": 32785,
+              "sha256": "4b2b7f593b04eb29b58a16ce9c54bc57b4806ce8d49970ad902f06ef7d8f1ea2"
+            },
+            {
+              "path": "assets/product-report.md",
+              "size": 1370,
+              "sha256": "c1fa663d8ebdd11bd58e9ca888b507dd13f2c491a843fe9c6dd72f65c2c5a41f"
+            },
+            {
+              "path": "assets/project-home.md",
+              "size": 671,
+              "sha256": "d788cca26566ffeca982553523fb40203616674cf88baf8ac32769757f8c8c4d"
+            },
+            {
+              "path": "assets/project.json",
+              "size": 548,
+              "sha256": "8df52b9d9d8d6dc8eaa766abc123d0d8537f8ac6bf5872e05d05a0abcd88f8eb"
+            },
+            {
+              "path": "assets/source-report.md",
+              "size": 2325,
+              "sha256": "d407b390c8cb75b4aeee7ecd5fb5cdebef1669e616379b28808f70bf8ca80d2c"
+            },
+            {
+              "path": "assets/technical-report.md",
+              "size": 2865,
+              "sha256": "f72981367a29ef6d231be1d4993a3acb2ecf509b139a11789604f3cb3e393b1c"
+            },
+            {
+              "path": "references/impact.md",
+              "size": 2805,
+              "sha256": "a12df7484d6127fa1b8f1ee59564a0a2cfde4bfd0da99c01ae2e80ee6b16016d"
+            },
+            {
+              "path": "references/methods.md",
+              "size": 2153,
+              "sha256": "5e33cf65f9b8dd4d00938ced7861ea11ac6362f308d50996cf7f979e86c61c3a"
+            },
+            {
+              "path": "references/multitable.md",
+              "size": 6297,
+              "sha256": "0af3b3476fd92b3d1c95c072a88bdc008d7d37918e5d04fc2393760c99112baa"
+            },
+            {
+              "path": "references/records.md",
+              "size": 4917,
+              "sha256": "453c7e045e533488088abc29689141a5a402d8fc51c7cc4d9f2c726bcd27056d"
+            },
+            {
+              "path": "references/reporting.md",
+              "size": 5717,
+              "sha256": "76b96f227e399bf4f797cb9db720f3b38fd351068bbede2efe9ff620e80df4d1"
+            },
+            {
+              "path": "references/research.md",
+              "size": 4359,
+              "sha256": "40688e9da4e52759038a9f964bdd9e7dbb7dfcf4c80ef8475beb5517c6fd8d2c"
+            },
+            {
+              "path": "references/storage.md",
+              "size": 5534,
+              "sha256": "a360775674b047b1d29bce1dd3184aa9f93f99efbf16af59a1240db0a3c63a33"
+            },
+            {
+              "path": "scripts/check_project.py",
+              "size": 9726,
+              "sha256": "8124a7babdceba75770fc8467d536e23f9a88fe171e2e008b3d347d0f0719d42"
+            }
+          ],
+          "reason": "研究成果综合调研、逐篇报告与证据图文分析、影响力快照；父包同步嵌套内容；入口核对后兼容工坊原生工具与外部 CLI，不强制旧客户端连接"
+        }
+      ],
+      "previews": [
+        {
+          "path": "previews/reading-template.png",
+          "size": 172375,
+          "sha256": "15c255326a18bbedf114d4e42c62d2f2cd1cc947fddcc0ab86d2203fdf166dbd"
+        },
+        {
+          "path": "previews/synthesis-template.png",
+          "size": 152286,
+          "sha256": "efa03d766afa19ba01d3218c50e7b4b560ad9e09d66f92ed9b5de21067bc0853"
+        }
+      ]
+    },
+    {
+      "id": "visual-canvas-editing",
+      "imported_version": "0.1.0",
+      "version": "0.1.0",
+      "preexisting_commit": "1aee4c5fe0fb9f33c3c4fbe3cbba604b0c1afbd0",
+      "date": "2026-11-30",
+      "reason": "调研任务开始前已提交的视觉创作指引调整；只补记现状来源，不修改该资源内容或版本。",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "size": 2532,
+          "sha256": "ac49fe843f68914318dbd2a2bdf02dfdb1dd209b9e1092ab56376f7cf7528d40",
+          "mode": 420
+        }
+      ],
+      "original_archive": "docs/imports/originals/visual-canvas-editing-0.1.0.zip",
+      "original_archive_sha256": "bf5c575cd79598d20c69dfa51b3d32a25d4b73ae2872ba49bf7efae9c46bfcfc"
+    },
+    {
+      "id": "visual-generation-tasks",
+      "imported_version": "0.1.0",
+      "version": "0.1.0",
+      "preexisting_commit": "1aee4c5fe0fb9f33c3c4fbe3cbba604b0c1afbd0",
+      "date": "2026-11-30",
+      "reason": "调研任务开始前已提交的视觉创作指引调整；只补记现状来源，不修改该资源内容或版本。",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "size": 2592,
+          "sha256": "f628d18ca6f40520a583feb984800d0e8e845032fc9098ef0cafe8f1f4adcd9c",
+          "mode": 420
+        }
+      ],
+      "original_archive": "docs/imports/originals/visual-generation-tasks-0.1.0.zip",
+      "original_archive_sha256": "974ce9c8b7a31473aa9ee2ac84288801ca0289c86bbe0f6cc216981011061b0b"
+    },
+    {
+      "id": "visual-project-assets",
+      "imported_version": "0.1.0",
+      "version": "0.1.0",
+      "preexisting_commit": "1aee4c5fe0fb9f33c3c4fbe3cbba604b0c1afbd0",
+      "date": "2026-11-30",
+      "reason": "调研任务开始前已提交的视觉创作指引调整；只补记现状来源，不修改该资源内容或版本。",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "size": 2214,
+          "sha256": "5fff889b505b96ea9364ae5c3cc9d628c132a1d13ed0760ae054a0dee364f2c9",
+          "mode": 420
+        }
+      ],
+      "original_archive": "docs/imports/originals/visual-project-assets-0.1.0.zip",
+      "original_archive_sha256": "d325bea987ad87fb2da2f12f491fa7603e4b319d8ff2c3d4ceff2671eff0e83f"
+    }
+  ]
+}
