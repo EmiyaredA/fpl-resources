@@ -27,3 +27,6 @@ pnpm start
 维护指南：[编写资源](docs/authoring.md)、[发布](docs/publishing.md)、[接入草案](docs/compatibility.md)。
 
 浏览器验收：先启动生产看板，再运行 `pnpm test:browser`（需要本机 Chrome、Python 3）。截图和结果保存到 `.local/qa/`。`pnpm run pack` 需要写出 run，避免调用 pnpm 自带的 npm 包打包命令。
+
+
+目录与文件归档说明见[目录导航](.agent-workbench/structure.md)。
