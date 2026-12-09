@@ -26,7 +26,7 @@ export async function scan(root) {
  if(!['draft','published'].includes(r.status))fail('status 需要 draft 或 published');
  if(!Array.isArray(r.files)||!r.files.length||r.files.some(x=>typeof x!=='string')||new Set(r.files).size!==r.files.length)fail('files 需要非空且无重复文件列表');
  if(!r.files.includes(r.entry))fail('entry 必须在 files 中');
- const files=[];const content={};for(const rel of [...r.files].sort()){const data=await fs.readFile(await safeFile(base,rel));if(data.length>64*1024*1024)fail(`文件超过首版 64 MiB 限制: ${rel}`);content[rel]=data;files.push({path:rel,size:data.length,sha256:hash(data)});}
+ const files=[];for(const rel of [...r.files].sort()){const data=await fs.readFile(await safeFile(base,rel));if(data.length>64*1024*1024)fail(`文件超过首版 64 MiB 限制: ${rel}`);files.push({path:rel,size:data.length,sha256:hash(data)});}
  const content_sha256=hash(JSON.stringify(files));
  if(r.type==='skill'){const skill=parse((await fs.readFile(await safeFile(base,'SKILL.md'),'utf8')).split('---')[1]||'');if(!skill?.name||!skill?.description)fail('Skill 缺少 name / description');}
  const previews=[];for(const p of r.previews||[]){if(!['image','pdf','video','audio'].includes(p.kind))fail('预览类型不支持');const data=await fs.readFile(await safeFile(base,p.path));previews.push({...p,size:data.length,sha256:hash(data)});}
