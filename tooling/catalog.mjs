@@ -15,7 +15,9 @@ async function discover(dir) {const out=[];for(const d of (await fs.readdir(dir,
 export async function scan(root) {
  const source=JSON.parse(await fs.readFile(path.join(root,'source.json'),'utf8'));const items=[],errors=[];
  for(const file of await discover(root)) {try {
- const r=parse(await fs.readFile(file,'utf8'));const base=path.dirname(file);const fail=m=>{throw Error(m);};
+ const manifest = await fs.readFile(file);
+ const r = parse(manifest.toString('utf8'));
+ const base=path.dirname(file);const fail=m=>{throw Error(m);};
  for(const k of ['id','name','version','description','license','entry','format'])if(typeof r[k]!=='string'||!r[k].trim())fail(`缺少字段 ${k}`);
  if(!/^[a-z0-9]+(?:[.-][a-z0-9]+)*$/.test(r.id))fail('id 格式无效');
  if(!/^\d+\.\d+\.\d+(?:-[a-z0-9.-]+)?$/.test(r.version))fail('version 需要语义版本');
@@ -32,11 +34,48 @@ export async function scan(root) {
  const previews=[];for(const p of r.previews||[]){if(!['image','pdf','video','audio'].includes(p.kind))fail('预览类型不支持');const data=await fs.readFile(await safeFile(base,p.path));previews.push({...p,size:data.length,sha256:hash(data)});}
  if(r.status==='published'&&r.license==='LicenseRef-Unknown')fail('许可未知的内容不能发布');
  if(items.some(i=>i.id===r.id))fail('资源 ID 重复');
- items.push({...r,source_id:source.source_id,files,previews,content_sha256,preview_status:!previews.length?'missing':r.preview_content_sha256===content_sha256?'current':'stale',base:path.relative(root,base).split(path.sep).join('/')});
+ items.push({...r,manifest_sha256:hash(manifest),source_id:source.source_id,files,previews,content_sha256,preview_status:!previews.length?'missing':r.preview_content_sha256===content_sha256?'current':'stale',base:path.relative(root,base).split(path.sep).join('/')});
  }catch(e){errors.push({file:path.relative(root,file),message:e.message});}}
  for(const r of items){for(const dep of r.dependencies||[]){if(!items.some(i=>i.id===dep.id&&i.version===dep.version))errors.push({file:r.base+'/resource.yaml',message:`依赖缺失或版本不匹配: ${dep.id}@${dep.version}`});}}
  const byId=new Map(items.map(i=>[i.id,i]));const visit=(id,stack=[])=>{if(stack.includes(id))throw Error('依赖循环: '+[...stack,id].join(' → '));for(const d of byId.get(id)?.dependencies||[])if(byId.has(d.id))visit(d.id,[...stack,id]);};try{for(const r of items)visit(r.id);}catch(e){errors.push({file:'dependencies',message:e.message});}
  return {source,revision:hash(JSON.stringify(items)),items,errors};
 }
-export async function archive(root,item) {const files={};for(const f of [...item.files,...item.previews.map(p=>({path:p.path}))])files[f.path]=new Uint8Array(await fs.readFile(await safeFile(path.join(root,item.base),f.path)));files['resource.yaml']=new Uint8Array(await fs.readFile(path.join(root,item.base,'resource.yaml')));const sorted=Object.fromEntries(Object.entries(files).sort(([a],[b])=>a.localeCompare(b)).map(([k,v])=>[k,[v,{mtime:new Date('2020-01-01T00:00:00Z')}]]));return Buffer.from(zipSync(sorted,{level:6}));}
-export function publicItem(item){const {base,...rest}=item;return rest;}
+// Read from the catalog root so every path component, including the resource
+// directory, is checked again if the scan came from the dashboard cache.
+export async function verifiedFile(root, item, file) {
+  const relative = item.base ? item.base + '/' + file.path : file.path;
+  const bytes = await fs.readFile(await safeFile(root, relative));
+  if (hash(bytes) !== file.sha256) {
+    throw new Error(`资源文件已变化，请重新扫描：${relative}`);
+  }
+  return bytes;
+}
+
+// Keep just one resource in memory. ZIP and static export share the same bytes.
+export async function readPackage(root, item) {
+  const manifest = {path: 'resource.yaml', sha256: item.manifest_sha256};
+  const files = new Map();
+  for (const entry of [manifest, ...item.files, ...item.previews]) {
+    const previous = files.get(entry.path);
+    if (previous) {
+      if (hash(previous) !== entry.sha256) throw Error(`文件声明不一致，请重新扫描：${entry.path}`);
+      continue;
+    }
+    files.set(entry.path, await verifiedFile(root, item, entry));
+  }
+  const sorted = [...files].sort(([a],[b]) => a.localeCompare(b));
+  const entries = sorted.map(([name, bytes]) => [
+    name, [new Uint8Array(bytes.buffer, bytes.byteOffset, bytes.byteLength), {mtime: new Date('2020-01-01T00:00:00Z')}],
+  ]);
+  const zip = Buffer.from(zipSync(Object.fromEntries(entries), {level: 6}));
+  return {zip, files};
+}
+
+export async function archive(root, item) {
+  return (await readPackage(root, item)).zip;
+}
+
+export function publicItem(item) {
+  const {base, manifest_sha256, ...rest} = item;
+  return rest;
+}
