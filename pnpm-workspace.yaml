@@ -1,0 +1,6 @@
+# Package manifests under skills/ are distributed content.
+packages:
+  - '.'
+
+allowBuilds:
+  'esbuild@0.28.2': true
