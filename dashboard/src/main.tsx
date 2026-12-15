@@ -7,15 +7,22 @@ import './upstream/creative-workshop.css';
 import './upstream/integrations-foundation.css';
 import './upstream/integrations-components.css';
 import './style.css';
+import { createCatalogLoader, readCatalog } from './catalog-loader';
 type FileEntry={path:string,size:number,sha256:string};
 type Item={id:string,name:string,type:string,version:string,description:string,license:string,status:string,format:string,entry:string,tags:string[],targets:string[],content_sha256:string,preview_status:string,files:FileEntry[],previews:{path:string,kind:string,label?:string}[],dependencies:{id:string,version:string}[],origin?:string,integration_kind?:string};
 type Catalog={source:{name:string,source_id:string},revision:string,items:Item[],errors:{file:string,message:string}[]};
 const types:Record<string,string>={skill:'Skills',template:'模板',workflow:'工作流',preset:'预设',asset:'素材',integration:'集成',bundle:'组合包'};
 const icon:Record<string,string>={skill:'✳',template:'▤',workflow:'⌘',preset:'◈',asset:'◉',integration:'⌁',bundle:'▦'};
-const staticMode=async()=>{const r=await fetch('api/catalog.json');if(!r.ok)throw Error('无法读取资源目录');return r.json();};
-function App(){const [section,setSection]=useState(location.hash==='#integrations'?'integrations':'creative'),[mine,setMine]=useState(false),[integrationKind,setIntegrationKind]=useState('skills');const [catalog,setCatalog]=useState<Catalog>(),[error,setError]=useState(''),[isStatic,setStatic]=useState(false),[query,setQuery]=useState(''),[type,setType]=useState('all'),[target,setTarget]=useState('all'),[tag,setTag]=useState('all'),[selected,setSelected]=useState(location.hash.slice(1)),[tab,setTab]=useState('overview'),[file,setFile]=useState(''),[text,setText]=useState(''),[page,setPage]=useState(0);
- const load=async()=>{try{let c;try{const r=await fetch('/api/catalog');if(!r.ok)throw Error();c=await r.json();if(!c.items)throw Error();}catch{c=await staticMode();setStatic(true);}setCatalog(c);setError('');}catch(e){setError(String(e));}};
- useEffect(()=>{load();const timer=setInterval(load,5000);const onHash=()=>{setSelected(decodeURIComponent(location.hash.slice(1)));setTab('overview');setFile('');setPage(0);};window.addEventListener('hashchange',onHash);return()=>{clearInterval(timer);window.removeEventListener('hashchange',onHash);};},[]);
+function App(){const [section,setSection]=useState(location.hash==='#integrations'?'integrations':'creative'),[mine,setMine]=useState(false),[integrationKind,setIntegrationKind]=useState('skills');const [loaded,setLoaded]=useState<{catalog:Catalog,isStatic:boolean}>(),[error,setError]=useState(''),[query,setQuery]=useState(''),[type,setType]=useState('all'),[target,setTarget]=useState('all'),[tag,setTag]=useState('all'),[selected,setSelected]=useState(location.hash.slice(1)),[tab,setTab]=useState('overview'),[file,setFile]=useState(''),[text,setText]=useState(''),[page,setPage]=useState(0);
+ const catalog=loaded?.catalog,isStatic=loaded?.isStatic??false;
+ const [loader]=useState(()=>createCatalogLoader<Catalog>({
+  live:signal=>readCatalog<Catalog>('/api/catalog',signal),
+  fallback:signal=>readCatalog<Catalog>('api/catalog.json',signal),
+  publish:snapshot=>{setLoaded(snapshot);setError('');},
+  fail:error=>setError(String(error)),
+ }));
+ const load=()=>{void loader.load();};
+ useEffect(()=>{void loader.load();const timer=setInterval(()=>void loader.loadIfIdle(),5000);const onHash=()=>{setSelected(decodeURIComponent(location.hash.slice(1)));setTab('overview');setFile('');setPage(0);};window.addEventListener('hashchange',onHash);return()=>{clearInterval(timer);loader.cancel();window.removeEventListener('hashchange',onHash);};},[loader]);
  const item=catalog?.items.find(i=>i.id===selected);
  const url=(i:Item,p:string,download=false)=>isStatic?`content/${i.id}/${p.split('/').map(encodeURIComponent).join('/')}`:`/api/resources/${i.id}/file?path=${encodeURIComponent(p)}${download?'&download=1':''}`;
  useEffect(()=>{if(!item)return;const p=tab==='files'?file:item.entry;if(!p){setText('');return;}let active=true;setText('正在加载…');fetch(url(item,p)).then(async r=>{if(!r.ok)throw Error('文件读取失败');return r.text();}).then(t=>{if(active)setText(t);}).catch(e=>{if(active)setText(e.message);});return()=>{active=false;};},[item?.content_sha256,item?.id,file,tab,isStatic]);
